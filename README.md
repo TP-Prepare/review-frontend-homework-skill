@@ -32,4 +32,4 @@ $skill-installer https://github.com/TP-Prepare/review-frontend-homework-skill/tr
 
 ## Пример запроса
 
-> отревьюй PR 4 в homework_2026_2
+> проверь PR 4 в homework_2026_2
